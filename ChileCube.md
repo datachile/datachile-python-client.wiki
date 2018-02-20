@@ -33,8 +33,20 @@ Devuelve un listado de objetos de todas las combinaciones de consultas que se pu
 ```
 
 ### ChileCube.get_comunas() | _List_
+Return list of _comunas_ availables in DataChile.
+```
+[
+    {
+        "comuna_id": 1,
+        "comuna": "Concepción",
+        "region_id": 1,
+        "region": "Biobío"
+    }
+]
+```
 
 ### ChileCube.get_regiones() | _List_
+Return list of regions availables in DataChile.
 
 ### ChileCube.get_members(cube_id, dimension, level)
 
