@@ -1,1 +1,2 @@
-Welcome to the datachile-api wiki!
+# Introduction
+The DataChile API package is meant to provide you, the developer, with a set of tools to help you easily and quickly work with data available in [https://datachile.io](https://datachile.io). 
