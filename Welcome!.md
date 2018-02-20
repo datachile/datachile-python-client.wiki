@@ -7,3 +7,25 @@ This is a global class, and connect with DataChile website data.
 
 ### ChileCube.get_cubes()
 Get list of cubes availables in DataChile
+
+### ChileCube.get_measures(cube_id)
+Get list of measures availables in a certain cube
+```
+[
+  {
+    "name": "Output",
+    "caption": "Output",
+    "annotations": {},
+    "full_name": "[Measures].[Output]",
+    "aggregator": "SUM"
+  },
+  ...
+  {
+    "name": "Investment",
+    "caption": "Investment",
+    "annotations": {},
+    "full_name": "[Measures].[Investment]",
+    "aggregator": "SUM"
+  }
+]
+```
