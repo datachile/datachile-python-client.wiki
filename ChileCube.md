@@ -7,6 +7,30 @@ Get list of cubes availables in DataChile
 
 ### ChileCube.get_drilldowns(cube_id) | _List_
 
+```
+[
+    {
+	"dimension": "Date",
+	"hierarchy": "Date",
+	"level": "Year",
+	"drilldown": ["Date", "Date", "Year"]
+    },
+    ...
+    {
+	"dimension": "Tax Geography",
+	"hierarchy": "Geography",
+	"level": "Region",
+	"drilldown": ["Tax Geography", "Geography", "Region"]
+    },
+    {
+	"dimension": "Tax Geography",
+	"hierarchy": "Geography",
+	"level": "Comuna",
+	"drilldown": ["Tax Geography", "Geography", "Comuna"]
+    }
+]
+```
+
 ### ChileCube.get_comunas() | _List_
 
 ### ChileCube.get_regiones() | _List_
