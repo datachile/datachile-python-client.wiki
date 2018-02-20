@@ -6,6 +6,7 @@ Get list of cubes availables in DataChile
 ### ChileCube.get_cube(cube_id)
 
 ### ChileCube.get_drilldowns(cube_id) | _List_
+Devuelve un listado de objetos de todas las combinaciones de consultas que se pueden realizar en el cubo. Además, `drilldown` property return a list with `[ dimension, hierarchy, level ]` that is used in `.get()`.
 
 ```
 [
