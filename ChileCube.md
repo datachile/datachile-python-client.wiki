@@ -50,7 +50,7 @@ Return list of regions availables in DataChile.
 
 ### ChileCube.get_members(cube_id, dimension, level)
 
-### ChileCube.get(cube_id, params={}, lang="en", sort=False, fm="json"):
+### ChileCube.get(cube_id, params={}, lang="en"):
 
 ### ChileCube.get_measures(cube_id) | _List_
 Get list of measures availables in a certain cube
