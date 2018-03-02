@@ -1,12 +1,21 @@
 This is a global class, and connect with DataChile website data.
 
+FYI: `cube_id` is considerated like `cube.name`. More information about cubes in [https://datachile.io/about/api](https://datachile.io/about/api)
+
+***
+
 ### ChileCube.get_cubes()
 Get list of cubes availables in DataChile
 
+***
+
 ### ChileCube.get_cube(cube_id)
+Get list of `dimensions`, `measures` and `annotations` availables in a cube.
+
+***
 
 ### ChileCube.get_drilldowns(cube_id) | _List_
-Devuelve un listado de objetos de todas las combinaciones de consultas que se pueden realizar en el cubo. Además, `drilldown` property return a list with `[ dimension, hierarchy, level ]` that is used in `.get()`.
+Return a list with all Dimensions, Hierarchies and Levels that are found in the cube. Besides, `drilldown` property return a list with `[ dimension, hierarchy, level ]` that is used in `.get()`.
 
 ```
 [
@@ -22,15 +31,11 @@ Devuelve un listado de objetos de todas las combinaciones de consultas que se pu
 	"hierarchy": "Geography",
 	"level": "Region",
 	"drilldown": ["Tax Geography", "Geography", "Region"]
-    },
-    {
-	"dimension": "Tax Geography",
-	"hierarchy": "Geography",
-	"level": "Comuna",
-	"drilldown": ["Tax Geography", "Geography", "Comuna"]
     }
 ]
 ```
+
+***
 
 ### ChileCube.get_comunas() | _List_
 Return list of _comunas_ availables in DataChile.
@@ -45,12 +50,33 @@ Return list of _comunas_ availables in DataChile.
 ]
 ```
 
+***
+
 ### ChileCube.get_regiones() | _List_
 Return list of regions availables in DataChile.
 
-### ChileCube.get_members(cube_id, dimension, level)
+***
 
-### ChileCube.get(cube_id, params={}, lang="en"):
+### ChileCube.get_members(cube_id, dimension, level)
+For an particular cube, get the members belonging to a certain level in a dimension.
+
+***
+
+### ChileCube.get(cube_id, params={}, lang="en")
+Return tidy data from cube.
+
+By default, params are:
+```
+params={
+    "drilldowns": [],
+    "measures": [],
+    "cuts": [],
+    "parents": False
+}
+```
+> _* Always you must define at least one drilldown and one measure._
+
+***
 
 ### ChileCube.get_measures(cube_id) | _List_
 Get list of measures availables in a certain cube
