@@ -70,7 +70,12 @@ By default, params are:
 params={
     "drilldowns": [],
     "measures": [],
-    "cuts": [],
+    "cuts": [
+      {
+        "drilldown": [],
+        "values": []
+      }
+    ],
     "parents": False
 }
 ```
