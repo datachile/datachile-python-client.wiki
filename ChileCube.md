@@ -62,7 +62,7 @@ For an particular cube, get the members belonging to a certain level in a dimens
 
 ***
 
-### ChileCube.get(cube_id, params={}, lang="en")
+### ChileCube.get(cube_id, params={}, lang="en", df=False)
 Return tidy data from cube.
 
 By default, params are:
@@ -78,6 +78,8 @@ params={
     ],
     "parents": False
 }
+
+By default, data return like a `dict`, but you can set `df=True` for to return like a pandas `DataFrame`
 ```
 > _* Always you must define at least one drilldown and one measure._
 
