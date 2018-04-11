@@ -78,10 +78,10 @@ params={
     ],
     "parents": False
 }
-
-By default, data return like a `dict`, but you can set `df=True` for to return like a pandas `DataFrame`
 ```
 > _* Always you must define at least one drilldown and one measure._
+
+By default, data return like a `dict`, but you can set `df=True` for to return like a pandas `DataFrame`
 
 ***
 
